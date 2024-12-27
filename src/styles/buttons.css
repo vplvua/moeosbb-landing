@@ -1,0 +1,291 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/*----------------------*/
+/* ------ Primary ------ */
+/*----------------------*/
+.button.primary {
+  padding: 19px 20px;
+  background-color: var(--primary-color);
+  color: var(--neutral-01);
+  text-transform: none;
+  text-decoration: none;
+  text-align: right;
+  font-size: 16px;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 160%;
+  letter-spacing: -0.3px;
+}
+
+.button.primary:hover {
+  background-color: var(--primary-color-hover);
+  transition: background-color 0.3s ease;
+  box-shadow: 0px 8px 38px 0px rgba(0, 0, 0, 0.08);
+}
+
+.button.primary:active {
+  background-color: var(--primary-color-hover);
+  box-shadow: 0px 8px 38px 0px rgba(0, 0, 0, 0.08);
+}
+
+.button.primary:focus {
+  outline: none;
+}
+
+.button.primary:focus-visible {
+  outline: 1px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.button.primary:disabled {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.primary:disabled:hover {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.primary:disabled:active {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.primary:disabled:focus {
+  outline: none;
+}
+
+.button.primary:disabled:focus-visible {
+  outline: none;
+}
+
+/*----------------------*/
+/* ------ Outline ------ */
+/*----------------------*/
+.button.outline {
+  padding: 19px 20px;
+  background-color: var(--neutral-01);
+  color: var(--primary-color);
+  border: 1.5px solid var(--neutral-03, #e3e5ea);
+}
+
+.button.outline:hover {
+  background-color: var(--primary-color-hover);
+  border: 1.5px solid var(--primary-color-hover);
+  transition: background-color 0.3s ease;
+}
+
+.button.outline:active {
+  background-color: var(--neutral-02);
+  transition: background-color 0.3s ease;
+}
+
+.button.outline:focus {
+  outline: none;
+}
+
+.button.outline:focus-visible {
+  outline: 1px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.button.outline:disabled {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.outline:disabled:hover {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.outline:disabled:active {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.outline:disabled:focus {
+  outline: none;
+}
+
+.button.outline:disabled:focus-visible {
+  outline: none;
+}
+
+/*----------------------*/
+/* ------ Link ------ */
+/*----------------------*/
+.button.link {
+  padding: 0;
+  background-color: transparent;
+  color: var(--neutral-07);
+  text-decoration: none;
+}
+
+.button.link:hover {
+  color: var(--neutral-07);
+  padding: 4px 0px;
+  border-bottom: 1.5px solid var(--neutral-07);
+  transition: background-color 0.3s ease;
+}
+
+.button.link:active {
+  color: var(--neutral-07);
+  padding: 4px 0px;
+  border-bottom: 1.5px solid var(--neutral-07);
+}
+
+.button.link:focus {
+  outline: none;
+}
+
+.button.link:focus-visible {
+  outline: 1px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.button.link:disabled {
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.link:disabled:hover {
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.link:disabled:active {
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.link:disabled:focus {
+  outline: none;
+}
+
+.button.link:disabled:focus-visible {
+  outline: none;
+}
+
+/*----------------------*/
+/* ------ Secondary ------ */
+/*----------------------*/
+.button.secondary {
+  padding: 19px 20px;
+  background-color: var(--neutral-07);
+  color: var(--neutral-01);
+}
+
+.button.secondary:hover {
+  box-shadow: 0px 8px 38px 0px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.3s ease;
+}
+
+.button.secondary:active {
+  box-shadow: 0px 8px 38px 0px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.3s ease;
+}
+
+.button.secondary:focus {
+  outline: none;
+}
+
+.button.secondary:focus-visible {
+  outline: 1px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.button.secondary:disabled {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.secondary:disabled:hover {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.secondary:disabled:active {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.secondary:disabled:focus {
+  outline: none;
+}
+
+.button.secondary:disabled:focus-visible {
+  outline: none;
+}
+
+/*----------------------*/
+/* ------ Small ------ */
+/*----------------------*/
+.button.small {
+  padding: 12px 14px;
+  border: 1.5px solid var(--neutral-03, #e3e5ea);
+  background-color: var(--neutral-01);
+}
+
+.button.small:hover {
+  border: 1.5px solid var(--neutral-07);
+  transition: border 0.3s ease;
+}
+
+.button.small:active {
+  border: 1.5px solid var(--neutral-07);
+  transition: background-color 0.3s ease;
+}
+
+.button.small:focus {
+  outline: none;
+}
+
+.button.small:focus-visible {
+  outline: 1px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+.button.small:disabled {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.small:disabled:hover {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.small:disabled:active {
+  background-color: var(--neutral-03);
+  color: var(--neutral-05);
+  cursor: not-allowed;
+}
+
+.button.small:disabled:focus {
+  outline: none;
+}
+
+.button.small:disabled:focus-visible {
+  outline: none;
+}

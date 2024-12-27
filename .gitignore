@@ -1,0 +1,28 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Dependency
+node_modules/
+vendor/
+
+# Temporary Files
+*.log
+*.tmp
+.cache/
+./svg/
+
+# Bild
+dist/
+build/
+
+# Local Environment
+*.local
+.env
+
+# Parcel
+.parcel-cache/
+dist/

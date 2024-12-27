@@ -1,0 +1,44 @@
+/* Import local variables */
+@import "./variables.css";
+
+/* Import typography */
+@import "./typography.css";
+
+/* Import buttons */
+@import "./buttons.css";
+
+/* Import header */
+@import "./header.css";
+
+/* Base Styles */
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
+/* Container */
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--spacing-unit);
+  width: 100%;
+}
+
+.icon {
+  fill: currentColor;
+  display: inline-block;
+  vertical-align: middle;
+}

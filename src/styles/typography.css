@@ -1,0 +1,53 @@
+/* Import fonts */
+@import "./font.css";
+
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Inter", sans-serif;
+}
+
+p,
+span,
+div,
+a,
+input,
+textarea,
+button {
+  font-family: "Inter", sans-serif;
+}
+
+/* Regular text */
+.regular-text {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+}
+
+/* Bold text */
+.bold-text {
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+}
+
+/* Thin text */
+.thin-text {
+  font-family: "Inter", sans-serif;
+  font-weight: 100;
+}
+
+/* Italic text */
+.italic-text {
+  font-family: "Inter", sans-serif;
+  font-style: italic;
+  font-weight: 400;
+}
