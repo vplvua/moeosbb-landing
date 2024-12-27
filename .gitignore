@@ -13,7 +13,7 @@ vendor/
 *.log
 *.tmp
 .cache/
-./svg/
+/svg/
 
 # Bild
 dist/
