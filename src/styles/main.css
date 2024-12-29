@@ -7,13 +7,23 @@
 /* Import buttons */
 @import "./buttons.css";
 
+/* Import logo */
+@import "../components/logo/logo.css";
+
 /* Import header */
-@import "./header.css";
+@import "../components/header/header.css";
+
+/* Import footer */
+@import "../components/footer/footer.css";
+
+/* Import home */
+@import "../components/home/home.css";
 
 /* Base Styles */
 html {
   box-sizing: border-box;
   font-size: 16px;
+  scroll-behavior: smooth;
 }
 
 *,
@@ -41,4 +51,18 @@ body {
   fill: currentColor;
   display: inline-block;
   vertical-align: middle;
+}
+
+.header-content,
+.footer-content,
+.main-content {
+  padding: calc(var(--spacing-unit) * 5);
+}
+
+@media (max-width: 575px) {
+  .header-content,
+  .footer-content,
+  .main-content {
+    padding: calc(var(--spacing-unit) * 2);
+  }
 }
