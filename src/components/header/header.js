@@ -1,20 +1,12 @@
-import { loadSprite, addIcon } from "../../scripts/sprite";
+import { initLogo } from "../logo/logo";
 
 export async function initHeader() {
   try {
-    await loadSprite();
-
     const response = await fetch(new URL("./header.html", import.meta.url));
     const html = await response.text();
     document.getElementById("header-container").innerHTML = html;
 
-    const headerLogoDiv = document.querySelector(".header-logo .logo");
-    if (headerLogoDiv) {
-      const logoIcon = addIcon("moeosbb", "logo");
-      if (logoIcon) {
-        headerLogoDiv.insertBefore(logoIcon, headerLogoDiv.firstChild);
-      }
-    }
+    await initLogo(".header-content .header-logo");
 
     const burgerMenu = document.querySelector(".burger-menu");
     const mainNav = document.querySelector(".main-nav");

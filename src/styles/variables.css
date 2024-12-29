@@ -17,6 +17,8 @@
   --neutral-06: #3c4147;
   --neutral-07: #0c1523;
 
+  --gradient-01: linear-gradient(135deg, #0c1523 31.78%, #6b6e86 63.45%);
+
   --background-color: #f3f7fa;
   --text-color: #333;
 
@@ -37,4 +39,15 @@
 
   /* Container */
   --container-width: 1296px;
+
+  /* Padding */
+  --section-padding: calc(var(--spacing-unit) * 15);
+
+  @media (min-width: 576px) {
+    --section-padding: calc(var(--spacing-unit) * 20);
+  }
+
+  @media (min-width: 992px) {
+    --section-padding: calc(var(--spacing-unit) * 32);
+  }
 }
