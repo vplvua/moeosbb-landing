@@ -51,6 +51,27 @@ button {
   font-weight: 400;
 }
 
+h1 {
+  font-size: 42px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: -0.0363636em;
+  line-height: 1em;
+  text-decoration: none;
+  text-transform: none;
+  margin: 0;
+  padding: 0;
+
+  background-image: linear-gradient(
+    282deg,
+    rgb(106, 109, 133) 0%,
+    rgb(12, 15, 35) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
 h2 {
   font-size: 36px;
   font-style: normal;
@@ -58,19 +79,32 @@ h2 {
   line-height: 1.1;
   letter-spacing: -2.5px;
 
-  background: var(--gradient-01);
+  background-image: linear-gradient(
+    173deg,
+    rgb(12, 15, 35) 0%,
+    rgb(107, 110, 134) 100%
+  );
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 @media (min-width: 576px) and (max-width: 991px) {
+  h1 {
+    font-size: 76px;
+  }
+
   h2 {
     font-size: 45px;
   }
 }
 
 @media (min-width: 992px) {
+  h1 {
+    font-size: 100px;
+    letter-spacing: -0.0363636em;
+  }
+
   h2 {
     font-size: 56px;
   }

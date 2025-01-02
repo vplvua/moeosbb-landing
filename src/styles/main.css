@@ -56,7 +56,7 @@ body {
 .header-content,
 .footer-content,
 .main-content {
-  padding: calc(var(--spacing-unit) * 5);
+  padding: calc(var(--spacing-unit) * 8);
 }
 
 @media (max-width: 575px) {
