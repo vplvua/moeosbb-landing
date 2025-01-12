@@ -50,4 +50,9 @@
   @media (min-width: 992px) {
     --section-padding: calc(var(--spacing-unit) * 32);
   }
+
+  /* Icons */
+  --icon-normal-size: 16px;
+  --icon-large-size: 24px;
+  --icon-color: #fff;
 }
