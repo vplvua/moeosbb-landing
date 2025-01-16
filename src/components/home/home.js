@@ -48,44 +48,6 @@ export async function initHome() {
 
     window.addEventListener("resize", updateImageScale);
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            if (
-              entry.target.classList.contains("month") ||
-              entry.target.classList.contains("year")
-            ) {
-              if (entry.target.classList.contains("month")) {
-                entry.target.classList.add("slide-up-visible");
-              } else if (entry.target.classList.contains("year")) {
-                entry.target.classList.add("slide-up-visible-delayed");
-              }
-            } else {
-              entry.target.classList.add("fade-in-visible");
-            }
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      {
-        threshold: 0.1,
-      }
-    );
-
-    const fadeElements = document.querySelectorAll(
-      ".hero-content-block, .pricing-content-block"
-    );
-    const slideElements = document.querySelectorAll(".month, .year");
-
-    fadeElements.forEach((element) => {
-      observer.observe(element);
-    });
-
-    slideElements.forEach((element) => {
-      observer.observe(element);
-    });
-
     window.addEventListener("beforeunload", () => {
       sessionStorage.setItem("scrollPosition", window.scrollY);
     });

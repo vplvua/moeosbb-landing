@@ -23,6 +23,7 @@
 .burger-menu .close-icon {
   position: absolute;
   left: 10px;
+  top: 10px;
   opacity: 0;
 }
 

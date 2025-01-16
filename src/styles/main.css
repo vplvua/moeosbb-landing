@@ -71,3 +71,22 @@ body {
     padding: calc(var(--spacing-unit) * 2);
   }
 }
+
+/* Animations */
+.animate-fade {
+  opacity: 0;
+}
+
+.fade-in-visible {
+  opacity: 1;
+  animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
