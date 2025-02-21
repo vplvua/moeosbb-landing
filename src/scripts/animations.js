@@ -9,6 +9,15 @@ export function initAnimations() {
             entry.target.classList.add("slide-up-visible-delayed");
           } else if (entry.target.classList.contains("animate-fade")) {
             entry.target.classList.add("fade-in-visible");
+          } else if (entry.target.classList.contains("benefits-list-item")) {
+            const items = document.querySelectorAll(".benefits-list-item");
+            const index = Array.from(items).indexOf(entry.target);
+            entry.target.style.animationDelay = `${index * 0.2}s`;
+            entry.target.classList.add("slide-up-benefits");
+          } else if (entry.target.classList.contains("animate-left")) {
+            entry.target.classList.add("slide-from-left");
+          } else if (entry.target.classList.contains("animate-right")) {
+            entry.target.classList.add("slide-from-right");
           }
           observer.unobserve(entry.target);
         }
@@ -21,12 +30,24 @@ export function initAnimations() {
 
   const fadeElements = document.querySelectorAll(".animate-fade");
   const priceElements = document.querySelectorAll(".month, .year");
+  const benefitsItems = document.querySelectorAll(".benefits-list-item");
+  const animateLeftRight = document.querySelectorAll(
+    ".animate-left, .animate-right"
+  );
 
   fadeElements.forEach((element) => {
     observer.observe(element);
   });
 
   priceElements.forEach((element) => {
+    observer.observe(element);
+  });
+
+  benefitsItems.forEach((element) => {
+    observer.observe(element);
+  });
+
+  animateLeftRight.forEach((element) => {
     observer.observe(element);
   });
 }

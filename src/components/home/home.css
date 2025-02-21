@@ -180,6 +180,251 @@
   }
 }
 
+.features-benefits {
+  padding: var(--section-padding) 0;
+
+  .features-benefits-content {
+    padding: 0 30px;
+    .features-benefits-content-block {
+      display: flex;
+      flex-direction: column;
+      gap: 100px;
+
+      .features-benefits-content-title {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+        h2 {
+          margin: 0 auto;
+          padding: 0;
+          text-align: center;
+        }
+      }
+
+      .benefits-list {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        max-width: 370px;
+        margin: 0 auto;
+
+        .benefits-list-item {
+          opacity: 0;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 25px;
+
+          .benefits-list-item-icon {
+            width: 56px;
+            height: 56px;
+            flex-shrink: 0;
+
+            svg {
+              width: 100%;
+              height: 100%;
+              color: var(--secondary-color);
+            }
+          }
+
+          .benefits-list-item-block {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 10px;
+
+            h3 {
+              margin: 0;
+              padding: 0;
+              font-size: 20px;
+              font-weight: 600;
+              font-style: normal;
+              letter-spacing: -0.3px;
+              line-height: 1.3;
+              text-align: center;
+            }
+
+            p {
+              margin: 0;
+              padding: 0;
+              font-size: 16px;
+              font-weight: 400;
+              font-style: normal;
+              letter-spacing: -0.3px;
+              line-height: 1.6;
+              text-align: center;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .features-benefits {
+    .features-benefits-content {
+      width: 100%;
+
+      .features-benefits-content-block {
+        .benefits-list {
+          display: flex;
+          flex-direction: row;
+          flex-wrap: nowrap;
+          justify-content: center;
+          gap: 30px;
+          max-width: none;
+
+          .benefits-list-item {
+            flex: 1;
+            flex-direction: row;
+            align-items: flex-start;
+            gap: 16px;
+
+            .benefits-list-item-icon {
+              width: 40px;
+              height: 40px;
+
+              svg {
+                width: 100%;
+                height: 100%;
+              }
+            }
+
+            .benefits-list-item-block {
+              align-items: flex-start;
+
+              h3 {
+                font-size: 24px;
+                text-align: left;
+              }
+
+              p {
+                font-size: 18px;
+                line-height: 1.7;
+                text-align: left;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.features {
+  padding: var(--section-padding) 0;
+
+  .features-content {
+    padding: 0 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+
+    .features-content-images {
+      max-width: 528px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      margin: 0 auto;
+
+      .small-images {
+        display: flex;
+        flex-direction: row;
+        gap: 40px;
+
+        .small-left,
+        .small-right {
+          width: calc(50% - 20px);
+
+          img {
+            width: 100%;
+            object-fit: cover;
+            object-position: center center;
+            border-radius: 10px;
+            box-shadow: rgba(0, 0, 0, 0.08) 0px 3px 50px 0px;
+          }
+        }
+      }
+
+      .big-image {
+        width: 100%;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          object-position: center center;
+          border-radius: 10px;
+          box-shadow: rgba(0, 0, 0, 0.08) 0px 3px 50px 0px;
+        }
+      }
+    }
+
+    .features-content-block {
+      max-width: 528px;
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: calc(var(--spacing-unit) * 12);
+
+      .features-content-title {
+        h2 {
+          margin: 0;
+          text-align: center;
+        }
+      }
+
+      .features-content-text {
+        p {
+          margin: 0;
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+
+@media (min-width: 992px) {
+  .features {
+    .features-content {
+      flex-direction: row;
+      justify-content: space-between;
+      gap: calc(var(--spacing-unit) * 20);
+
+      .features-content-images {
+        width: 38%;
+        max-width: 38%;
+      }
+
+      .features-content-block {
+        max-width: 50%;
+        width: 50%;
+        align-items: flex-start;
+        text-align: left;
+
+        .features-content-title {
+          h2 {
+            text-align: left;
+          }
+        }
+
+        .features-content-text {
+          p {
+            text-align: left;
+          }
+        }
+      }
+    }
+  }
+}
+
 .pricing {
   background-color: var(--background-color);
   padding: var(--section-padding) 0;
@@ -424,5 +669,71 @@
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+.slide-up-benefits {
+  animation: slideUpBenefits 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+}
+
+@keyframes slideUpBenefits {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animations */
+.animate-left,
+.animate-right {
+  opacity: 0;
+  pointer-events: none;
+  position: relative;
+}
+
+.animate-left {
+  transform: translateX(-70px);
+}
+
+.animate-right {
+  transform: translateX(70px);
+}
+
+.slide-from-left {
+  animation: slideFromLeft 0.8s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+}
+
+.slide-from-right {
+  animation: slideFromRight 0.8s cubic-bezier(0.34, 0.15, 0.3, 0.95) 0.5s
+    forwards;
+}
+
+@keyframes slideFromLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-70px);
+    pointer-events: none;
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+  }
+}
+
+@keyframes slideFromRight {
+  0% {
+    opacity: 0;
+    transform: translateX(70px);
+    pointer-events: none;
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
   }
 }
