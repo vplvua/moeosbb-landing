@@ -18,6 +18,13 @@ export function initAnimations() {
             entry.target.classList.add("slide-from-left");
           } else if (entry.target.classList.contains("animate-right")) {
             entry.target.classList.add("slide-from-right");
+          } else if (
+            entry.target.classList.contains("numbers-content-section")
+          ) {
+            const items = document.querySelectorAll(".numbers-content-section");
+            const index = Array.from(items).indexOf(entry.target);
+            entry.target.style.animationDelay = `${index * 0.2}s`;
+            entry.target.classList.add("slide-numbers");
           }
           observer.unobserve(entry.target);
         }
@@ -48,6 +55,11 @@ export function initAnimations() {
   });
 
   animateLeftRight.forEach((element) => {
+    observer.observe(element);
+  });
+
+  const numbersSections = document.querySelectorAll(".numbers-content-section");
+  numbersSections.forEach((element) => {
     observer.observe(element);
   });
 }
