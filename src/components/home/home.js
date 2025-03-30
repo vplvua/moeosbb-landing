@@ -60,7 +60,42 @@ export async function initHome() {
       });
       sessionStorage.removeItem("scrollPosition");
     }
+
+    initPriceTab();
   } catch (error) {
     console.error("Error loading home:", error);
   }
+}
+
+function initPriceTab() {
+  const tabButtons = document.querySelectorAll(".price-tab-button");
+  const priceNumbers = document.querySelectorAll(".price-number");
+  const pricePeriods = document.querySelectorAll(".price-period");
+  const yearText = document.querySelector(".year-text");
+
+  function updatePrices(period) {
+    priceNumbers.forEach((price) => {
+      const value = price.dataset[period];
+      price.textContent = `${value}`;
+    });
+
+    pricePeriods.forEach((periodElement) => {
+      const value = periodElement.getAttribute(`data-${period}`);
+      periodElement.textContent = value;
+    });
+
+    if (period === "year") {
+      yearText.classList.add("visible");
+    } else {
+      yearText.classList.remove("visible");
+    }
+  }
+
+  tabButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      tabButtons.forEach((btn) => btn.classList.remove("active"));
+      button.classList.add("active");
+      updatePrices(button.dataset.period);
+    });
+  });
 }

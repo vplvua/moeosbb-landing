@@ -25,6 +25,8 @@ export function initAnimations() {
             const index = Array.from(items).indexOf(entry.target);
             entry.target.style.animationDelay = `${index * 0.2}s`;
             entry.target.classList.add("slide-numbers");
+          } else if (entry.target.classList.contains("price")) {
+            entry.target.classList.add("slide-up-visible");
           }
           observer.unobserve(entry.target);
         }
@@ -60,6 +62,11 @@ export function initAnimations() {
 
   const numbersSections = document.querySelectorAll(".numbers-content-section");
   numbersSections.forEach((element) => {
+    observer.observe(element);
+  });
+
+  const priceBlocks = document.querySelectorAll(".price");
+  priceBlocks.forEach((element) => {
     observer.observe(element);
   });
 }
