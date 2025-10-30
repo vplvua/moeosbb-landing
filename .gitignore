@@ -26,3 +26,7 @@ build/
 # Parcel
 .parcel-cache/
 dist/
+
+# AI documents
+.claude/
+.github/
