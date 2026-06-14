@@ -14,6 +14,22 @@ export function initAnimations() {
             const index = Array.from(items).indexOf(entry.target);
             entry.target.style.animationDelay = `${index * 0.2}s`;
             entry.target.classList.add("slide-up-benefits");
+          } else if (
+            entry.target.classList.contains("accountants-benefits-item")
+          ) {
+            const items = document.querySelectorAll(
+              ".accountants-benefits-item"
+            );
+            const index = Array.from(items).indexOf(entry.target);
+            entry.target.style.animationDelay = `${index * 0.2}s`;
+            entry.target.classList.add("slide-up-benefits");
+          } else if (
+            entry.target.classList.contains("residents-cabinet-card")
+          ) {
+            const items = document.querySelectorAll(".residents-cabinet-card");
+            const index = Array.from(items).indexOf(entry.target);
+            entry.target.style.animationDelay = `${index * 0.2}s`;
+            entry.target.classList.add("slide-up-benefits");
           } else if (entry.target.classList.contains("animate-left")) {
             entry.target.classList.add("slide-from-left");
           } else if (entry.target.classList.contains("animate-right")) {
@@ -40,6 +56,12 @@ export function initAnimations() {
   const fadeElements = document.querySelectorAll(".animate-fade");
   const priceElements = document.querySelectorAll(".month, .year");
   const benefitsItems = document.querySelectorAll(".benefits-list-item");
+  const accountantsBenefitsItems = document.querySelectorAll(
+    ".accountants-benefits-item"
+  );
+  const residentsCabinetCards = document.querySelectorAll(
+    ".residents-cabinet-card"
+  );
   const animateLeftRight = document.querySelectorAll(
     ".animate-left, .animate-right"
   );
@@ -53,6 +75,14 @@ export function initAnimations() {
   });
 
   benefitsItems.forEach((element) => {
+    observer.observe(element);
+  });
+
+  accountantsBenefitsItems.forEach((element) => {
+    observer.observe(element);
+  });
+
+  residentsCabinetCards.forEach((element) => {
     observer.observe(element);
   });
 
