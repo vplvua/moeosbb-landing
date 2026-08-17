@@ -20,7 +20,7 @@
   font-weight: 600;
   font-style: normal;
   color: var(--neutral-07);
-  text-transform: uppercase;
+  /* text-transform: uppercase; */
   text-decoration: none;
   line-height: 36%;
   letter-spacing: -1.437px;
