@@ -73,8 +73,8 @@
         font-size: 20px;
         font-style: normal;
         font-weight: 500;
-        line-height: 1.7;
-        letter-spacing: -0.3px;
+        line-height: var(--line-relaxed);
+        letter-spacing: var(--tracking-body);
         color: var(--neutral-06);
         text-decoration: none;
         margin: 0;
@@ -91,13 +91,13 @@
   justify-content: space-between;
   flex-direction: column;
   gap: 10px;
-  border-top: 1px solid var(--neutral-03);
+  border-top: var(--border-hairline);
 
   font-size: 16px;
   font-style: normal;
   font-weight: 500;
-  line-height: 1.6;
-  letter-spacing: -0.3px;
+  line-height: var(--line-normal);
+  letter-spacing: var(--tracking-body);
   color: var(--neutral-06);
 
   .footer-bottom-left {
@@ -129,8 +129,8 @@
         text-decoration: none;
         font-size: 16px;
         font-weight: 500;
-        line-height: 1.6;
-        letter-spacing: -0.3px;
+        line-height: var(--line-normal);
+        letter-spacing: var(--tracking-body);
         transition: color 0.3s ease;
       }
 

@@ -22,10 +22,10 @@
 /* Base Styles */
 html {
   box-sizing: border-box;
-  font-size: 16px;
+  font-size: var(--font-size-base);
   font-weight: 400;
-  line-height: 1.6;
-  letter-spacing: -0.3px;
+  line-height: var(--line-normal);
+  letter-spacing: var(--tracking-body);
   scroll-behavior: smooth;
 }
 
@@ -38,7 +38,7 @@ html {
 body {
   margin: 0;
   padding: 0;
-  line-height: 1.5;
+  line-height: var(--line-normal);
   color: var(--text-color);
 }
 

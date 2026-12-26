@@ -133,7 +133,7 @@
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
-    border-radius: 12px;
+    border-radius: var(--radius-lg);
   }
 
   .nav-list {
@@ -148,8 +148,8 @@
       font-size: 16px;
       font-style: normal;
       font-weight: 500;
-      line-height: 160%;
-      letter-spacing: -0.3px;
+      line-height: var(--line-normal);
+      letter-spacing: var(--tracking-body);
       outline: none;
 
       a {
@@ -203,8 +203,8 @@
           font-size: 16px;
           font-style: normal;
           font-weight: 500;
-          line-height: 160%;
-          letter-spacing: -0.3px;
+          line-height: var(--line-normal);
+          letter-spacing: var(--tracking-body);
 
           a {
             text-decoration: none;
@@ -221,7 +221,7 @@
   }
 }
 
-@media (max-width: 768px) and (min-width: 576px) {
+@media (max-width: 767px) and (min-width: 576px) {
   .header-content {
     nav {
       margin-left: calc(var(--spacing-unit) * 10);

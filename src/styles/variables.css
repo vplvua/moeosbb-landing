@@ -1,3 +1,4 @@
+/* Token names and values mirror the Моє ОСББ design system (tokens.css). */
 :root {
   /* Colors */
   --primary-color: #4c3dff;
@@ -18,6 +19,8 @@
   --neutral-07: #0c1523;
 
   --gradient-01: linear-gradient(135deg, #0c1523 31.78%, #6b6e86 63.45%);
+  --gradient-h1: linear-gradient(282deg, #6a6d85 0%, #0c0f23 100%);
+  --gradient-h2: linear-gradient(173deg, #0c0f23 0%, #6b6e86 100%);
 
   --background-color: #f3f7fa;
   --text-color: #333;
@@ -26,16 +29,34 @@
   --spacing-unit: 4px;
 
   /* Typography */
-  --font-size-base: 1em;
-  --font-size-h1: 2.5rem;
-  --font-size-h2: 2rem;
-  --font-size-h3: 1.75rem;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
 
-  /* Breakpoints */
-  --breakpoint-sm: 576px;
-  --breakpoint-md: 768px;
-  --breakpoint-lg: 992px;
-  --breakpoint-xl: 1200px;
+  --font-size-base: 16px;
+  --font-size-h1: 100px; /* from 992px */
+  --font-size-h2: 56px; /* from 992px */
+  --font-size-h3: 32px; /* from 992px */
+  --font-size-numeric: 68px;
+  --font-size-price: 56px;
+  --font-size-lead: 20px;
+  --font-size-body: 18px;
+  --font-size-small: 16px;
+  --font-size-micro: 14px;
+
+  --line-tight: 1.1;
+  --line-snug: 1.2;
+  --line-normal: 1.6;
+  --line-relaxed: 1.7;
+
+  --tracking-display: -0.0363636em;
+  --tracking-h2: -2.5px;
+  --tracking-body: -0.3px;
+
+  /* Breakpoints (reference only: media queries cannot read variables) */
+  --bp-sm: 576px;
+  --bp-md: 768px;
+  --bp-lg: 992px;
+  --bp-xl: 1200px;
 
   /* Container */
   --container-width: 1296px;
@@ -50,6 +71,31 @@
   @media (min-width: 992px) {
     --section-padding: calc(var(--spacing-unit) * 32);
   }
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 15px;
+  --radius-hero: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 3px 50px 0 rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 38px 0 rgba(0, 0, 0, 0.08);
+  --shadow-pop: 0 10px 30px 0 rgba(0, 0, 0, 0.08);
+  --shadow-tab: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+
+  /* Borders */
+  --border-hairline: 1px solid var(--neutral-03);
+  --border-input: 1.5px solid var(--neutral-03);
+  --device-bezel: 14px solid var(--neutral-07);
+
+  /* Motion */
+  --ease-bounce-soft: cubic-bezier(0.34, 0.15, 0.3, 0.95);
+  --dur-fast: 0.3s;
+  --dur-medium: 0.6s;
+  --dur-slow: 0.8s;
 
   /* Icons */
   --icon-normal-size: 16px;

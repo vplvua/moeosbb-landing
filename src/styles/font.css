@@ -1,41 +1,16 @@
+/* Inter variable: one file per style covers every weight from 100 to 900 */
 @font-face {
   font-family: "Inter";
-  src: url("../assets/fonts/Inter-Regular.woff2") format("woff2"),
-    url("../assets/fonts/Inter-Regular.woff") format("woff");
-  font-weight: normal;
+  src: url("../assets/fonts/InterVariable.woff2") format("woff2");
+  font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("../assets/fonts/Inter-Italic.woff2") format("woff2"),
-    url("../assets/fonts/Inter-Italic.woff") format("woff");
-  font-weight: normal;
+  src: url("../assets/fonts/InterVariable-Italic.woff2") format("woff2");
+  font-weight: 100 900;
   font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter";
-  src: url("../assets/fonts/Inter-Bold.woff2") format("woff2");
-  font-weight: bold;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter";
-  src: url("../assets/fonts/Inter-ExtraBold.woff2") format("woff2");
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Inter";
-  src: url("../assets/fonts/Inter-Black.woff2") format("woff2");
-  font-weight: 900;
-  font-style: normal;
   font-display: swap;
 }

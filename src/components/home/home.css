@@ -44,9 +44,8 @@
           font-size: 20px;
           font-weight: 400;
           font-style: normal;
-          letter-spacing: -0.3px;
-          line-height: 1.7;
-          color: var(--neutral-06);
+          letter-spacing: var(--tracking-body);
+          line-height: var(--line-relaxed);
           text-align: center;
           width: 95%;
           margin: 0;
@@ -73,7 +72,7 @@
         height: 100%;
         object-fit: cover;
         object-position: center center;
-        border-radius: 8px 8px 0 0;
+        border-radius: var(--radius-sm) var(--radius-sm) 0 0;
         border-left: 4px solid var(--neutral-07);
         border-right: 4px solid var(--neutral-07);
         border-top: 4px solid var(--neutral-07);
@@ -99,7 +98,7 @@
 
       .hero-image-block {
         .hero-image {
-          border-radius: 8px 8px 0 0;
+          border-radius: var(--radius-sm) var(--radius-sm) 0 0;
           border-left: 8px solid var(--neutral-07);
           border-right: 8px solid var(--neutral-07);
           border-top: 8px solid var(--neutral-07);
@@ -125,7 +124,7 @@
 
       .hero-image-block {
         .hero-image {
-          border-radius: 10px 10px 0 0;
+          border-radius: var(--radius-md) var(--radius-md) 0 0;
           border-left: 10px solid var(--neutral-07);
           border-right: 10px solid var(--neutral-07);
           border-top: 10px solid var(--neutral-07);
@@ -159,10 +158,10 @@
         position: relative;
 
         .hero-image {
-          border-radius: 20px 20px 0 0;
-          border-left: 14px solid var(--neutral-07);
-          border-right: 14px solid var(--neutral-07);
-          border-top: 14px solid var(--neutral-07);
+          border-radius: var(--radius-hero) var(--radius-hero) 0 0;
+          border-left: var(--device-bezel);
+          border-right: var(--device-bezel);
+          border-top: var(--device-bezel);
           border-bottom: 0;
         }
       }
@@ -241,7 +240,7 @@
               font-size: 20px;
               font-weight: 600;
               font-style: normal;
-              letter-spacing: -0.3px;
+              letter-spacing: var(--tracking-body);
               line-height: 1.3;
               text-align: center;
             }
@@ -252,8 +251,8 @@
               font-size: 16px;
               font-weight: 400;
               font-style: normal;
-              letter-spacing: -0.3px;
-              line-height: 1.6;
+              letter-spacing: var(--tracking-body);
+              line-height: var(--line-normal);
               text-align: center;
             }
           }
@@ -303,7 +302,7 @@
 
               p {
                 font-size: 18px;
-                line-height: 1.7;
+                line-height: var(--line-relaxed);
                 text-align: left;
               }
             }
@@ -344,8 +343,8 @@
             width: 100%;
             object-fit: cover;
             object-position: center center;
-            border-radius: 10px;
-            box-shadow: rgba(0, 0, 0, 0.08) 0px 3px 50px 0px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-card);
           }
         }
       }
@@ -358,8 +357,8 @@
           height: 100%;
           object-fit: cover;
           object-position: center center;
-          border-radius: 10px;
-          box-shadow: rgba(0, 0, 0, 0.08) 0px 3px 50px 0px;
+          border-radius: var(--radius-md);
+          box-shadow: var(--shadow-card);
         }
       }
     }
@@ -446,11 +445,11 @@
       h2 {
         margin: 0;
         padding: 0;
-        font-size: 68px;
+        font-size: var(--font-size-numeric);
         font-weight: 800;
         font-style: normal;
         letter-spacing: -0.5px;
-        line-height: 1.2;
+        line-height: var(--line-snug);
         text-transform: uppercase;
         color: var(--neutral-01);
         background: none;
@@ -460,6 +459,7 @@
       p {
         margin: 0;
         padding: 0;
+        color: var(--neutral-01);
       }
 
       .icon {
@@ -538,7 +538,6 @@
         p {
           margin: 0;
           padding: 0;
-          color: var(--neutral-06);
           text-align: center;
         }
       }
@@ -580,10 +579,9 @@
               font-size: 20px;
               font-weight: 600;
               font-style: normal;
-              letter-spacing: -0.3px;
+              letter-spacing: var(--tracking-body);
               line-height: 1.3;
               text-align: center;
-              color: var(--neutral-07);
             }
 
             p {
@@ -592,10 +590,9 @@
               font-size: 16px;
               font-weight: 400;
               font-style: normal;
-              letter-spacing: -0.3px;
-              line-height: 1.6;
+              letter-spacing: var(--tracking-body);
+              line-height: var(--line-normal);
               text-align: center;
-              color: var(--neutral-06);
             }
           }
         }
@@ -614,8 +611,8 @@
         height: auto;
         object-fit: cover;
         object-position: center center;
-        border-radius: 10px;
-        box-shadow: rgba(0, 0, 0, 0.08) 0px 3px 50px 0px;
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-card);
       }
     }
   }
@@ -646,7 +643,7 @@
 
               p {
                 font-size: 18px;
-                line-height: 1.7;
+                line-height: var(--line-relaxed);
                 text-align: left;
               }
             }
@@ -694,7 +691,7 @@
 }
 
 .accountants-benefits-item.slide-up-benefits {
-  animation: slideUpBenefits 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+  animation: slideUpBenefits 0.6s var(--ease-bounce-soft) forwards;
 }
 
 .residents-cabinet {
@@ -727,7 +724,6 @@
         p {
           margin: 0;
           padding: 0;
-          color: var(--neutral-06);
           text-align: center;
         }
       }
@@ -745,8 +741,8 @@
           gap: 16px;
           padding: calc(var(--spacing-unit) * 5);
           background-color: var(--neutral-01);
-          border: 1px solid var(--neutral-03);
-          border-radius: 15px;
+          border: var(--border-hairline);
+          border-radius: var(--radius-xl);
           opacity: 0;
 
           .residents-cabinet-card-number {
@@ -758,10 +754,10 @@
             justify-content: center;
             background-color: rgba(76, 61, 255, 0.08);
             color: var(--primary-color);
-            border-radius: 12px;
+            border-radius: var(--radius-lg);
             font-size: 14px;
             font-weight: 700;
-            letter-spacing: -0.3px;
+            letter-spacing: var(--tracking-body);
           }
 
           .residents-cabinet-card-body {
@@ -775,9 +771,8 @@
               font-size: 18px;
               font-weight: 600;
               font-style: normal;
-              letter-spacing: -0.3px;
+              letter-spacing: var(--tracking-body);
               line-height: 1.3;
-              color: var(--neutral-07);
             }
 
             p {
@@ -786,9 +781,8 @@
               font-size: 16px;
               font-weight: 400;
               font-style: normal;
-              letter-spacing: -0.3px;
-              line-height: 1.6;
-              color: var(--neutral-06);
+              letter-spacing: var(--tracking-body);
+              line-height: var(--line-normal);
             }
           }
         }
@@ -836,7 +830,7 @@
             width: 110px;
             height: 24px;
             background-color: var(--neutral-07);
-            border-radius: 999px;
+            border-radius: var(--radius-pill);
           }
         }
 
@@ -892,7 +886,7 @@
 
               p {
                 font-size: 16px;
-                line-height: 1.6;
+                line-height: var(--line-normal);
               }
             }
           }
@@ -934,7 +928,7 @@
 }
 
 .residents-cabinet-card.slide-up-benefits {
-  animation: slideUpBenefits 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+  animation: slideUpBenefits 0.6s var(--ease-bounce-soft) forwards;
 }
 
 .pricing {
@@ -959,12 +953,10 @@
       h2 {
         margin-bottom: 0;
         font-weight: 700;
-        letter-spacing: -0.0416667em;
-        line-height: 1.2;
+        line-height: var(--line-snug);
       }
 
       p {
-        color: var(--neutral-06);
         margin: 0 auto;
       }
     }
@@ -982,7 +974,7 @@
         .year {
           max-width: 335px;
           background-color: var(--neutral-01);
-          border-radius: 15px;
+          border-radius: var(--radius-xl);
           padding: 30px;
           display: flex;
           flex-direction: column;
@@ -1006,18 +998,18 @@
                 font-size: 16px;
                 font-weight: 600;
                 font-style: normal;
-                letter-spacing: -0.3px;
-                line-height: 1.6;
+                letter-spacing: var(--tracking-body);
+                line-height: var(--line-normal);
               }
 
               p {
                 margin: 0;
                 padding: 0;
                 font-style: normal;
-                font-size: 56px;
+                font-size: var(--font-size-price);
                 font-weight: 600;
-                letter-spacing: -2.5px;
-                line-height: 1.1;
+                letter-spacing: var(--tracking-h2);
+                line-height: var(--line-tight);
                 color: var(--neutral-07);
               }
             }
@@ -1026,8 +1018,7 @@
             .year-description {
               p {
                 margin: 0;
-                color: var(--neutral-06);
-                line-height: 1.6;
+                line-height: var(--line-normal);
               }
             }
           }
@@ -1049,8 +1040,8 @@
               font-size: 16px;
               font-weight: 600;
               font-style: normal;
-              letter-spacing: -0.3px;
-              line-height: 1.6;
+              letter-spacing: var(--tracking-body);
+              line-height: var(--line-normal);
             }
 
             ul {
@@ -1115,13 +1106,11 @@
     h2 {
       margin-bottom: 0;
       font-weight: 700;
-      letter-spacing: -0.0416667em;
-      line-height: 1.2;
+      line-height: var(--line-snug);
       text-align: center;
     }
 
     p {
-      color: var(--neutral-06);
       margin: 0 auto;
     }
 
@@ -1132,12 +1121,12 @@
       gap: 10px;
       background: var(--neutral-02);
       padding: 4px;
-      border-radius: 10px;
+      border-radius: var(--radius-md);
       margin-top: 32px;
 
       .price-tab-button {
         padding: 10px 20px;
-        border-radius: 8px;
+        border-radius: var(--radius-sm);
         border: none;
         background: transparent;
         cursor: pointer;
@@ -1147,29 +1136,9 @@
 
       .price-tab-button.active {
         background: var(--neutral-01);
-        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        box-shadow: var(--shadow-tab);
       }
 
-      .year-discount {
-        display: none;
-        align-items: center;
-        gap: 8px;
-        padding: 6px 12px;
-        background: var(--secondary-color);
-        color: var(--neutral-01);
-        border-radius: 6px;
-        font-size: 14px;
-      }
-
-      .year-discount.visible {
-        display: flex;
-      }
-
-      .year-discount svg {
-        width: 16px;
-        height: 16px;
-        animation: bounce 1s infinite;
-      }
     }
 
     .price-description {
@@ -1177,7 +1146,6 @@
       width: 100%;
 
       p {
-        color: var(--neutral-06);
         margin: 0;
         text-align: center;
         opacity: 0;
@@ -1228,14 +1196,14 @@
         flex-direction: column;
         align-items: center;
         overflow: hidden;
-        border-radius: 10px;
-        border: 1px solid var(--neutral-03);
+        border-radius: var(--radius-md);
+        border: var(--border-hairline);
         padding: 40px;
         opacity: 0;
         transition: box-shadow 0.3s ease, transform 0.3s ease;
 
         &:hover {
-          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+          box-shadow: var(--shadow-pop);
           transform: translateY(-2px);
         }
 
@@ -1245,10 +1213,10 @@
           p {
             margin: 0;
             color: var(--neutral-07);
-            line-height: 1.2;
+            line-height: var(--line-snug);
             font-size: 16px;
             font-weight: 500;
-            letter-spacing: -0.3px;
+            letter-spacing: var(--tracking-body);
           }
         }
 
@@ -1264,10 +1232,10 @@
         .price-number {
           margin: 0;
           color: var(--neutral-07);
-          line-height: 1.1;
+          line-height: var(--line-tight);
           font-size: 56px;
           font-weight: 600;
-          letter-spacing: -2.5px;
+          letter-spacing: var(--tracking-h2);
         }
 
         .price-divider {
@@ -1279,23 +1247,23 @@
       }
 
       .price-first.slide-up-visible {
-        animation: slideUp 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+        animation: slideUp 0.6s var(--ease-bounce-soft) forwards;
       }
 
       .price-second.slide-up-visible {
-        animation: slideUp 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) 0.2s
+        animation: slideUp 0.6s var(--ease-bounce-soft) 0.2s
           forwards;
       }
 
       .price-third.slide-up-visible {
-        animation: slideUp 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) 0.4s
+        animation: slideUp 0.6s var(--ease-bounce-soft) 0.4s
           forwards;
       }
     }
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .pricing-new {
     .pricing-new-content-block {
       .prices {
@@ -1367,11 +1335,11 @@
 .slide-up-visible {
   opacity: 1;
   display: block;
-  animation: slideUp 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+  animation: slideUp 0.6s var(--ease-bounce-soft) forwards;
 }
 
 .year.slide-up-visible-delayed {
-  animation: slideUpDelayed 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) 0.4s
+  animation: slideUpDelayed 0.6s var(--ease-bounce-soft) 0.4s
     forwards;
 }
 
@@ -1398,7 +1366,7 @@
 }
 
 .slide-up-benefits {
-  animation: slideUpBenefits 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+  animation: slideUpBenefits 0.6s var(--ease-bounce-soft) forwards;
 }
 
 @keyframes slideUpBenefits {
@@ -1429,11 +1397,11 @@
 }
 
 .slide-from-left {
-  animation: slideFromLeft 0.8s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+  animation: slideFromLeft 0.8s var(--ease-bounce-soft) forwards;
 }
 
 .slide-from-right {
-  animation: slideFromRight 0.8s cubic-bezier(0.34, 0.15, 0.3, 0.95) 0.5s
+  animation: slideFromRight 0.8s var(--ease-bounce-soft) 0.5s
     forwards;
 }
 
@@ -1468,7 +1436,7 @@
 }
 
 .slide-numbers {
-  animation: slideNumbers 0.6s cubic-bezier(0.34, 0.15, 0.3, 0.95) forwards;
+  animation: slideNumbers 0.6s var(--ease-bounce-soft) forwards;
 }
 
 @keyframes slideNumbers {
@@ -1479,15 +1447,5 @@
   to {
     opacity: 1;
     transform: translateX(0);
-  }
-}
-
-@keyframes bounce {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-4px);
   }
 }
