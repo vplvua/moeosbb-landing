@@ -5,12 +5,12 @@
   "source": "src/index.html",
   "scripts": {
     "start": "parcel src/*.html",
-    "build": "parcel build src/*.html --public-url ./",
+    "build": "parcel build src/index.html src/dashboard.html --public-url ./",
     "clean": "rm -rf dist/ .parcel-cache/",
     "dev": "npm run clean && npm run start",
     "generate-sprite": "node src/scripts/generate-sprite.js"
   },
-  "browserslist": "> 0.5%, last 2 versions, not dead",
+  "browserslist": "> 0.5%, last 2 versions, not dead, not op_mini all, not and_uc > 0, not kaios > 0",
   "dependencies": {
     "normalize.css": "^8.0.1"
   },
@@ -20,7 +20,6 @@
     "parcel": "^2.11.0",
     "svg-sprite": "^2.0.4"
   },
-  "main": "index.js",
   "license": "UNLICENSED",
   "private": true
 }
