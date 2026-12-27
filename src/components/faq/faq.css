@@ -1,0 +1,105 @@
+.faq {
+  padding: var(--section-padding) 0;
+
+  .container {
+    padding: 0 calc(var(--spacing-unit) * 4);
+  }
+
+  .faq-title {
+    margin: 0 0 calc(var(--spacing-unit) * 8);
+    text-align: center;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing-unit) * 3);
+    max-width: calc(var(--spacing-unit) * 220);
+    margin: 0 auto;
+  }
+
+  .faq-item {
+    border: var(--border-hairline);
+    border-radius: var(--radius-lg);
+    background-color: var(--neutral-01);
+    overflow-wrap: anywhere;
+  }
+
+  .faq-heading {
+    margin: 0;
+    font-size: var(--font-size-body);
+    line-height: var(--line-snug);
+  }
+
+  .faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--spacing-unit) * 4);
+    width: 100%;
+    padding: calc(var(--spacing-unit) * 4);
+    border: none;
+    border-radius: var(--radius-lg);
+    background-color: transparent;
+    color: var(--neutral-07);
+    font: inherit;
+    letter-spacing: var(--tracking-body);
+    text-align: left;
+    cursor: pointer;
+
+    &::after {
+      content: "";
+      flex-shrink: 0;
+      width: calc(var(--spacing-unit) * 2);
+      height: calc(var(--spacing-unit) * 2);
+      border-right: 2px solid var(--primary-color);
+      border-bottom: 2px solid var(--primary-color);
+      transform: rotate(45deg);
+      transition: transform var(--dur-fast) ease;
+    }
+
+    &[aria-expanded="true"]::after {
+      transform: rotate(225deg);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--primary-color);
+      outline-offset: 2px;
+    }
+  }
+
+  .faq-answer {
+    padding: 0 calc(var(--spacing-unit) * 4) calc(var(--spacing-unit) * 4);
+    animation: faq-answer-in var(--dur-fast) ease;
+
+    p {
+      margin: 0;
+      font-size: var(--font-size-small);
+    }
+  }
+
+  @media (min-width: 768px) {
+    .faq-question {
+      padding: calc(var(--spacing-unit) * 6);
+    }
+
+    .faq-answer {
+      padding: 0 calc(var(--spacing-unit) * 6) calc(var(--spacing-unit) * 6);
+
+      p {
+        font-size: var(--font-size-body);
+      }
+    }
+  }
+}
+
+@keyframes faq-answer-in {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--spacing-unit) * -2));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

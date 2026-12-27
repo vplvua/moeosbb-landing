@@ -19,6 +19,9 @@
 /* Import home */
 @import "../components/home/home.css";
 
+/* Import faq */
+@import "../components/faq/faq.css";
+
 /* Base Styles */
 html {
   box-sizing: border-box;
