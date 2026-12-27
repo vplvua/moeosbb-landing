@@ -16,7 +16,6 @@ export async function initFaq() {
     buttons.forEach((button) => {
       button.addEventListener("click", () => {
         const expand = button.getAttribute("aria-expanded") !== "true";
-        buttons.forEach((other) => setExpanded(other, false));
         setExpanded(button, expand);
       });
     });
