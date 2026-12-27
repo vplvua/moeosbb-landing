@@ -1,0 +1,92 @@
+.faq {
+  padding: var(--section-padding) calc(var(--spacing-unit) * 4) 0;
+  overflow-wrap: anywhere;
+
+  .faq-title {
+    margin: 0 0 calc(var(--spacing-unit) * 8);
+    text-align: center;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--spacing-unit) * 3);
+    max-width: calc(var(--spacing-unit) * 220);
+    margin: 0 auto;
+  }
+
+  .faq-item {
+    border: var(--border-hairline);
+    border-radius: var(--radius-lg);
+    background-color: var(--neutral-01);
+  }
+
+  .faq-item-heading {
+    margin: 0;
+    font-size: var(--font-size-body);
+    line-height: var(--line-normal);
+  }
+
+  .faq-item-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: calc(var(--spacing-unit) * 4);
+    width: 100%;
+    padding: calc(var(--spacing-unit) * 4) calc(var(--spacing-unit) * 5);
+    border: 0;
+    border-radius: var(--radius-lg);
+    background: transparent;
+    color: var(--neutral-07);
+    font-size: inherit;
+    font-weight: 600;
+    line-height: inherit;
+    letter-spacing: var(--tracking-body);
+    text-align: left;
+    cursor: pointer;
+
+    &::after {
+      content: "";
+      flex: 0 0 auto;
+      width: calc(var(--spacing-unit) * 2);
+      height: calc(var(--spacing-unit) * 2);
+      border-right: 2px solid var(--primary-color);
+      border-bottom: 2px solid var(--primary-color);
+      transform: rotate(45deg);
+      transition: transform var(--dur-fast) ease;
+    }
+
+    &[aria-expanded="true"]::after {
+      transform: rotate(225deg);
+    }
+
+    &:hover {
+      color: var(--primary-color);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--primary-color);
+      outline-offset: 2px;
+    }
+  }
+
+  .faq-item-answer {
+    padding: 0 calc(var(--spacing-unit) * 5) calc(var(--spacing-unit) * 4);
+    animation: faq-answer-in var(--dur-fast) var(--ease-bounce-soft);
+
+    p {
+      margin: 0;
+    }
+  }
+}
+
+@keyframes faq-answer-in {
+  from {
+    opacity: 0;
+    transform: translateY(calc(var(--spacing-unit) * -2));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
